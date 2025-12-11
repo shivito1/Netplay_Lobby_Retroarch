@@ -1,0 +1,9 @@
+{
+  "server_url": "http://localhost:8000",
+  "player_name": "Player",
+  "rom_directory": "/home/shivitoapps/ROMs/megadrive",
+  "retroarch_path": "/home/shivitoapps/Applications/RetroArch-Linux-x86_64.AppImage",
+  "cores_directory": "/home/shivitoapps/.config/retroarch/cores",
+  "network_mode": "LAN",
+  "retroarch_port": 55556
+}
